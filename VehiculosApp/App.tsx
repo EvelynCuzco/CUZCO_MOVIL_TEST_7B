@@ -4,6 +4,7 @@ import { useVehiculoForm } from "./state/useVehiculoForm";
 import { VehiculoUnoScreen } from "./screen/VehiculoUnoScreen";
 import { VehiculoDosScreen } from "./screen/VehiculoDosScreen";
 import { VehiculoTresScreen } from "./screen/VehiculoTresScreen";
+import { VehiculosRegistradosScreen } from "./screen/VehiculosRegistradosScreen";
 
 export default function App() {
   const {
@@ -41,6 +42,13 @@ export default function App() {
           form={form}
           goBack={() => goToStep(2)}
           onRegister={registrarVehiculo}
+        />
+      )}
+
+      {step === 4 && (
+        <VehiculosRegistradosScreen
+          vehicles={vehiculos}
+          onRegisterAnother={restartForm}
         />
       )}
 
