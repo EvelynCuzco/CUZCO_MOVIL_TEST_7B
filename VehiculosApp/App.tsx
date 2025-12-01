@@ -2,6 +2,7 @@ import React from "react";
 import { SafeAreaView, StatusBar, StyleSheet } from "react-native";
 import { useVehiculoForm } from "./state/useVehiculoForm";
 import { VehiculoUnoScreen } from "./screen/VehiculoUnoScreen";
+import { VehiculoDosScreen } from "./screen/VehiculoDosScreen";
 
 export default function App() {
   const {
@@ -21,6 +22,15 @@ export default function App() {
         <VehiculoUnoScreen
           form={form}
           updateField={updateField}
+          goToStep={goToStep as any}
+        />
+      )}
+
+      {step === 2 && (
+        <VehiculoDosScreen
+          form={form}
+          updateField={updateField}
+          goBack={() => goToStep(1)}
           goToStep={goToStep as any}
         />
       )}
