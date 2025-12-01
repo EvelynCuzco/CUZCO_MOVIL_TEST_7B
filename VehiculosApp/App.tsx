@@ -3,6 +3,7 @@ import { SafeAreaView, StatusBar, StyleSheet } from "react-native";
 import { useVehiculoForm } from "./state/useVehiculoForm";
 import { VehiculoUnoScreen } from "./screen/VehiculoUnoScreen";
 import { VehiculoDosScreen } from "./screen/VehiculoDosScreen";
+import { VehiculoTresScreen } from "./screen/VehiculoTresScreen";
 
 export default function App() {
   const {
@@ -32,6 +33,14 @@ export default function App() {
           updateField={updateField}
           goBack={() => goToStep(1)}
           goToStep={goToStep as any}
+        />
+      )}
+
+      {step === 3 && (
+        <VehiculoTresScreen
+          form={form}
+          goBack={() => goToStep(2)}
+          onRegister={registrarVehiculo}
         />
       )}
 

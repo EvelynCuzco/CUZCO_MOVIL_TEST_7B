@@ -71,10 +71,23 @@ export const VehiculoDosScreen: React.FC<Props> = ({
 };
 
 const styles = StyleSheet.create({
-  container: { flex: 1, padding: 24 },
-  title: { fontSize: 22, fontWeight: "bold", marginBottom: 4 },
-  subtitle: { marginBottom: 16 },
-  sectionTitle: { fontSize: 16, marginBottom: 12, fontWeight: "600" },
+  container: { 
+    flex: 1, 
+    padding: 24 
+},
+  title: { 
+    fontSize: 22, 
+    fontWeight: "bold", 
+    marginBottom: 4 
+},
+  subtitle: { 
+    marginBottom: 16 
+},
+  sectionTitle: { 
+    fontSize: 16, 
+    marginBottom: 12, 
+    fontWeight: "600" 
+},
   buttonRow: {
     flexDirection: "row",
     justifyContent: "space-between",
